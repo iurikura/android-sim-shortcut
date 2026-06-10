@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- SIM card icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,22L58,22C60.2,22 62,23.8 62,26L62,82C62,84.2 60.2,86 58,86L38,86C35.8,86 34,84.2 34,82L34,36L44,22L38,22Z"/>
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M40,24L56,24C58.2,24 60,25.8 60,28L60,80C60,82.2 58.2,84 56,84L40,84C37.8,84 36,82.2 36,80L36,34L46,24L40,24Z"/>
+    <!-- Chip on SIM -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M44,50L52,50C53.1,50 54,50.9 54,52L54,62C54,63.1 53.1,64 52,64L44,64C42.9,64 42,63.1 42,62L42,52C42,50.9 42.9,50 44,50Z"/>
+    <!-- Chip lines -->
+    <path
+        android:strokeColor="#F57F17"
+        android:strokeWidth="0.5"
+        android:pathData="M48,50L48,64M42,55L54,55M42,59L54,59"/>
+</vector>
